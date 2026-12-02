@@ -1,0 +1,232 @@
+[
+  {
+    "path": "textures/Decline/global-air.png",
+    "size": 1357973,
+    "sha256": "a0afe95c1d5bff42b6b7351ba464b6da046c7fc451a71ba0043217a34f028318"
+  },
+  {
+    "path": "textures/Decline/global-ground.png",
+    "size": 2777713,
+    "sha256": "9b6f1ef0f085e6f10e2a3fb8e73d7b8899b0078bf08e63fb1d2b2c5fdf75a544"
+  },
+  {
+    "path": "textures/Decline/global-seabed.jpg",
+    "size": 3472564,
+    "sha256": "726b053435f1b44d331026d9d8b50a349dea376096b447ae77b4017ba00af2ba"
+  },
+  {
+    "path": "textures/Decline/levant-sediment.jpg",
+    "size": 8515366,
+    "sha256": "8cc6c56e1ed82b2609b67fb282a4a901ce29f549cae4c134b41155f4255d529d"
+  },
+  {
+    "path": "textures/Decline/levant-surface.png",
+    "size": 15018028,
+    "sha256": "ebb77e130043995da126aac57b5eb0f3f8530b6fc9d6dd4a9fa8b2594d992133"
+  },
+  {
+    "path": "textures/Decline/night-refuges.png",
+    "size": 80271,
+    "sha256": "8b4e9281ca6b2e1a00180af786dc3a6ef697bd06481390be88a89803d632a781"
+  },
+  {
+    "path": "textures/Decline/plume-drift.png",
+    "size": 1531493,
+    "sha256": "e15bcd512eea14a1ee5dbc44ce9b80971547208557942b8ba80ccab5455d1f68"
+  },
+  {
+    "path": "textures/Decline/plume-head.png",
+    "size": 229852,
+    "sha256": "147b1723370d1e9469a453f5de2e7f35a5bc35908377f5ef706ce311b53bdaac"
+  },
+  {
+    "path": "textures/Decline/plume-shear.png",
+    "size": 2227335,
+    "sha256": "8826341440e16ca87c8f26fed56e209c96b44fbedb805cfa66970a22a60e83c5"
+  },
+  {
+    "path": "textures/Decline/plume-stream.png",
+    "size": 501955,
+    "sha256": "93679da9fa62bc06f04ee26bd1002a9b5dafeb69fb7cfb4ea464dfcdbd83bcae"
+  },
+  {
+    "path": "textures/Decline/regional-air.png",
+    "size": 2149602,
+    "sha256": "2882ea72f009f75cc1ee4f31150fa4f2d2ca9b4abae595a9117861ceee2fbed2"
+  },
+  {
+    "path": "textures/Decline/regional-ground.png",
+    "size": 4541972,
+    "sha256": "02bdd61a3ab531144871a049b8b00a0ec2062925d09fd93efd64623321fad842"
+  },
+  {
+    "path": "textures/Decline/regional-seabed.jpg",
+    "size": 1448626,
+    "sha256": "bb52d6dc52c9ad3f6dc825c4a988693835dd8fe09254f9f09aca216f75dd339f"
+  },
+  {
+    "path": "textures/Earth/arabian-rainbands.png",
+    "size": 3758547,
+    "sha256": "81ed85d2e05cd87e99c46c9d32b175a0f055b1588ba44cf9de387accca716891"
+  },
+  {
+    "path": "textures/Earth/caspian-front.png",
+    "size": 4474509,
+    "sha256": "b0b08f6e59bd46254f838688b5e046d19b71f6277cab6f1b6fc97ec4693e2e82"
+  },
+  {
+    "path": "textures/Earth/clouds.jpg",
+    "size": 13550853,
+    "sha256": "8d745854ae3e7da8c0ad7d20a69c78ce4ce752de526d068259f7f36b61f05236"
+  },
+  {
+    "path": "textures/Earth/dislocated_crust.png",
+    "size": 105588,
+    "sha256": "4ab66283e0ecd5c891613e0098d977b3b0e34d6ecc34ecd635145301f73f15d8"
+  },
+  {
+    "path": "textures/Earth/earth-july.jpg",
+    "size": 7248434,
+    "sha256": "459766342be532e8fcb65cf15a25735b42cca80dfdc6d3fdb17e31f42dd275a2"
+  },
+  {
+    "path": "textures/Earth/fault_relief_and_depth.png",
+    "size": 748316,
+    "sha256": "3e32d297edce3efe5c94d5738dd1a6da8044118d2dc37106059a66fdd1a4cea0"
+  },
+  {
+    "path": "textures/Earth/footwall_relief.png",
+    "size": 329689,
+    "sha256": "6301bce7325bf75580b61881497e5ecfae2972964bea2aa55923a57cb31defa2"
+  },
+  {
+    "path": "textures/Earth/fragmented_basins.png",
+    "size": 642562,
+    "sha256": "48a4352da89d55d2d1909f91aacca1b4b60cc74c285dfcdf0d30ab0dbf2a0d63"
+  },
+  {
+    "path": "textures/Earth/gulf-cyclone.png",
+    "size": 3305055,
+    "sha256": "01e3508242939d79c59c62f12f4a8e98447dbc49b93bd81c30e2ca8b0e1f2b1c"
+  },
+  {
+    "path": "textures/Earth/inland-night.png",
+    "size": 133347,
+    "sha256": "8fe33420e8604a37d92bf4e5b95b1a0135f63af15a13d4c09b29298467736fa1"
+  },
+  {
+    "path": "textures/Earth/ocean-mask.png",
+    "size": 376028,
+    "sha256": "a1aa894935d1e00bcabf9bc96d50cdf7764eab58366ef113443cad3c9d071694"
+  },
+  {
+    "path": "textures/Earth/tidal-lowlands.png",
+    "size": 345982,
+    "sha256": "c60505513cf72fabf1d6bf9c8da0cfd45bfd583c588fa5d53758b5f6bc61130d"
+  },
+  {
+    "path": "textures/Earth/west-asia-500m.jpg",
+    "size": 22805811,
+    "sha256": "2fd4160a99cb0a63c4ba1c638c006513bba38b13e2086d2d773f4a1fe659fa17"
+  },
+  {
+    "path": "textures/Earth/west-asia-shorelines.png",
+    "size": 432406,
+    "sha256": "64f7bb9991e28ae5e20391010412a6173e736507f357603bcae6862079020666"
+  },
+  {
+    "path": "textures/ironwork/Carrier_service_skin.png",
+    "size": 1273541,
+    "sha256": "24b4d8fcf79614bf796d3d941385ce8828edac5a7c1e64ad0c381208ce700ad1"
+  },
+  {
+    "path": "textures/ironwork/Empire_cast_relief.png",
+    "size": 171767,
+    "sha256": "b366813aa39031c8edb3669f2ea729e8216a29ccd60c1a6d550274d0d3c8a89e"
+  },
+  {
+    "path": "textures/ironwork/Empire_cast_steel.jpg",
+    "size": 1181255,
+    "sha256": "2cc2d91df75ee0dc42ef96aa97e4f14f2637bcf2e3a2091bda10ae0165dcfa63"
+  },
+  {
+    "path": "textures/ironwork/Empire_metropolis_glazing.png",
+    "size": 122285,
+    "sha256": "22700c88d659ff9ee99e123ca06809b75a667ca6bf97cd20c95fedc9c000458d"
+  },
+  {
+    "path": "textures/ironwork/Empire_night_glazing.png",
+    "size": 83565,
+    "sha256": "4038f1e7515774bbefca7946ea044a4bf48721e3b755737cd51dcaad0c01e52b"
+  },
+  {
+    "path": "textures/ironwork/Imperial_settlement_geography.png",
+    "size": 29818722,
+    "sha256": "bfc117f93f542efadd048284a207d0736813477783b071bab2789777f55c38c2"
+  },
+  {
+    "path": "textures/ironwork/Metropolitan_operating_floors.png",
+    "size": 635156,
+    "sha256": "8235f3e831c2bf73ae74634432e0af08caba13812cad8e58d666acc4b6a000e5"
+  },
+  {
+    "path": "textures/NASA_Deep_Star_Maps_8k.exr",
+    "size": 130530278,
+    "sha256": "dc6c4f413e85707a29a25a9451148154554ecca2c996f84fa8f47b65ef9ff7c4"
+  },
+  {
+    "path": "textures/Tectonics/africa-ash.png",
+    "size": 1385543,
+    "sha256": "3e4c4a9d6ae9d0b8008e1c2bc58708ab32d0a081204ffd2a5eff26fe63fd16c1"
+  },
+  {
+    "path": "textures/Tectonics/africa-cloud-breaks.png",
+    "size": 59612,
+    "sha256": "2a3fcb06efdd6144ae5ec04b2aaf8d437d84468cd6291e67a47f6c68c6f97c4f"
+  },
+  {
+    "path": "textures/Tectonics/africa-cloud-geometry.npz",
+    "size": 33772,
+    "sha256": "ed0333d487c47e41577d06af4c28c4924e76c34828be18c6f6e8129bb7a71f54"
+  },
+  {
+    "path": "textures/Tectonics/africa-facies.png",
+    "size": 4009284,
+    "sha256": "c559e7a0a4b716701ff4c746219105dbb82eda1895ec5494543837bbeb136d8c"
+  },
+  {
+    "path": "textures/Tectonics/africa_faults.png",
+    "size": 3787678,
+    "sha256": "4875bca93540d8e382cf8b2c7c31e7b766b3c2c0561b84b89cb57c3d290a63bc"
+  },
+  {
+    "path": "textures/Tectonics/andes-ash.png",
+    "size": 375127,
+    "sha256": "c6191dc47a45a695592ec0fb802bed1eacbc99baa3ba624e399b5340dff2175f"
+  },
+  {
+    "path": "textures/Tectonics/andes-cloud-geometry.npz",
+    "size": 9020,
+    "sha256": "0f1cd4b75a96f9c191a73817e11c2b6fb413a122a022c8f61b52b141f2c275a5"
+  },
+  {
+    "path": "textures/Tectonics/andes-facies.png",
+    "size": 944973,
+    "sha256": "a13abb15557ce608f214337b766e132f2e6fdd3e8f9dd1947220e6648b42b2de"
+  },
+  {
+    "path": "textures/Tectonics/andes_faults.png",
+    "size": 991832,
+    "sha256": "8b6d902e560960322f881105e6c18cd0abd518f154f508f8ffd72a2e7f9a7549"
+  },
+  {
+    "path": "textures/Tectonics/cloud_thermal_return.png",
+    "size": 43484,
+    "sha256": "66e9bbbc300f91bdf9ec259aeac9671764034c7039d814f0d9bc3a0723de4872"
+  },
+  {
+    "path": "textures/Tectonics/global_faults.png",
+    "size": 796162,
+    "sha256": "d8ca6c8961b462e5f8c9bdf7ea0ef1991798c8c11c96469344e74c2193540a16"
+  }
+]

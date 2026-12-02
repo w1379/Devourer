@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.blend
+*.blend[0-9]*
+*.log
+/output/
+/work/
+/film/
+/stills/
+/comparison/
+/poster/
+/textures/NASA_Deep_Star_Maps_8k.exr
+.DS_Store
+Thumbs.db
