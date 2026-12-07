@@ -1,5 +1,7 @@
 # 吞食者 / The Devourer
 
+[在作品官网观看静帧、短片与 360° 全景 · View the gallery](https://w1379.com/works/devourer/)
+
 从 Blender 空场景造一座外径 50,000 公里的钢铁大环，看它从南极套住地球，再沿主缆跟拍一节运送海水和矿石的货舱。这里收录了大环、行星、采掘设备和摄影机的 Python 源码，以及重建场景用的材质输入。场景以地心为原点，北极朝 +Z，1 个 Blender 单位代表 1,000 公里。
 
 The Devourer is a procedural Blender interpretation of Liu Cixin’s short story *The Devourer*. Build an editable freight carrier, or assemble the entire orbital ring, Earth, cable network and four animated shots from source.
